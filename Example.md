@@ -5,7 +5,7 @@ Please checkout the KAMP-DSL-Installer and navigate into the [Example](https://g
 Import both projects as Plugin Projects.
 
 ## Sample Rule
-The sample rule represents the following lookup method: ISArchitectureModelLookup#lookUpInterfacesAndSignaturesWithSignatures(ISArchitectureVersion, Collection<Signature>) which in turn is used by BPChangePropagationAnalysis#calculateAndMarkToInterfacePropagation(BPArchitectureVersion).
+The sample rule represents the following lookup method: [ISArchitectureModelLookup#lookUpInterfacesAndSignaturesWithSignatures(ISArchitectureVersion, Collection<Signature>)](https://github.com/KAMP-Research/KAMP4IS/blob/master/edu.kit.ipd.sdq.kamp4is/src/edu/kit/ipd/sdq/kamp4is/core/ISArchitectureModelLookup.java#L199) which in turn is used by [BPChangePropagationAnalysis#calculateAndMarkToInterfacePropagation(BPArchitectureVersion)](https://github.com/MartinLoeper/KAMP4BP/blob/master/edu.kit.ipd.sdq.kamp4bp/src/edu/kit/ipd/sdq/kamp4bp/core/BPChangePropagationAnalysis.java#L315).
 
 If you comment out the body of one of these methods you can compare the result of your custom dsl-expressed rule.
 Please note, that the methods above do a bit more. In particular the method *calculateAndMarkToInterfacePropagation(BPArchitectureVersion)* takes into account EntryLevelSystem calls. This is not covered by our sample rule.
