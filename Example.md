@@ -1,7 +1,7 @@
 This is an example which demonstrates how a rule from KAMP4BP is written in KAMP-DSL.
 
 ## Project
-Please checkout the KAMP-DSL-Installer and navigate into the Example directory.
+Please checkout the KAMP-DSL-Installer and navigate into the [Example](https://github.com/MartinLoeper/KAMP-DSL-Installer/tree/master/Example) directory.
 Import both projects as Plugin Projects.
 
 ## Sample Rule
