@@ -8,7 +8,7 @@ Import both projects as Plugin Projects.
 The sample rule represents the following lookup method: [ISArchitectureModelLookup#lookUpInterfacesAndSignaturesWithSignatures(ISArchitectureVersion, Collection<Signature>)](https://github.com/KAMP-Research/KAMP4IS/blob/master/edu.kit.ipd.sdq.kamp4is/src/edu/kit/ipd/sdq/kamp4is/core/ISArchitectureModelLookup.java#L199) which in turn is used by [BPChangePropagationAnalysis#calculateAndMarkToInterfacePropagation(BPArchitectureVersion)](https://github.com/MartinLoeper/KAMP4BP/blob/master/edu.kit.ipd.sdq.kamp4bp/src/edu/kit/ipd/sdq/kamp4bp/core/BPChangePropagationAnalysis.java#L315).
 
 If you comment out the body of one of these methods you can compare the result of your custom dsl-expressed rule.
-Please note, that the methods above do a bit more. In particular the method *calculateAndMarkToInterfacePropagation(BPArchitectureVersion)* takes into account EntryLevelSystem calls. This is not covered by our sample rule.
+Please note, that the methods above do a bit more. In particular the method *calculateAndMarkToInterfacePropagation(BPArchitectureVersion)* takes into account EntryLevelSystem calls. This is not covered by our sample rule. The sample rule covers Interface changes (ISModifyInterface items) only.
 
 > If you want to comment-out existing lookup or calculate methods in KAMP4BP, you have to start KAMP in debugging mode. Once you save changes, the JVM is hot swapping your code and you are ready to go without restarting KAMP.
 Please note that you are limited to intra-method changes ([as explained here](https://stackoverflow.com/questions/34473125/why-is-javas-debugging-hot-swap-limited-to-intra-method-changes)).
