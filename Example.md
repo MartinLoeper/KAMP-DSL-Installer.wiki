@@ -30,4 +30,4 @@ rule test: pcm::OperationSignature -> interface__OperationSignature;
 
 The rule *test* represents a corner case in which you might choose between a ForwardLookup and a BackwardLookup.
 In our example above we use a forward lookup, though a backward lookup would yield the same result.
-If you want to know how to chose between forward and backward lookups and why we favor forward lookups if both types are applicable, please visit [issue #46](https://github.com/MartinLoeper/KAMP-DSL/issues/46).
+If you want to know how to choose between forward and backward lookups and why we favor forward lookups if both types are applicable, please visit [issue #46](https://github.com/MartinLoeper/KAMP-DSL/issues/46).
