@@ -2,7 +2,7 @@ This is an example which demonstrates how a rule from KAMP4BP is written in KAMP
 
 ## Project
 Please checkout the KAMP-DSL-Installer and navigate into the [Example](https://github.com/MartinLoeper/KAMP-DSL-Installer/tree/master/Example) directory.
-Import both projects as Plugin Projects.
+Import both projects using <kbd>Import -> Existing Projects into Workspace</kbd>, select the *Example* directory and activate the checkbox 'Copy projects into workspace' -> Finish.
 
 ## Sample Rule
 The sample rule represents the following lookup method: [ISArchitectureModelLookup#lookUpInterfacesAndSignaturesWithSignatures(ISArchitectureVersion, Collection<Signature>)](https://github.com/KAMP-Research/KAMP4IS/blob/master/edu.kit.ipd.sdq.kamp4is/src/edu/kit/ipd/sdq/kamp4is/core/ISArchitectureModelLookup.java#L199) which in turn is used by [BPChangePropagationAnalysis#calculateAndMarkToInterfacePropagation(BPArchitectureVersion)](https://github.com/MartinLoeper/KAMP4BP/blob/master/edu.kit.ipd.sdq.kamp4bp/src/edu/kit/ipd/sdq/kamp4bp/core/BPChangePropagationAnalysis.java#L315).
